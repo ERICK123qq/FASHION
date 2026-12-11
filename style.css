@@ -1,0 +1,223 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f8f8;
+    color: #222;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h2 span {
+    color: #c58b54;
+}
+
+nav a {
+    text-decoration: none;
+    color: #222;
+    margin: 0 12px;
+}
+
+header button, .btn {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(90deg, #0009, #0002),
+    url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600')
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.produk {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.produk h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 3px 15px #0001;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.harga {
+    color: #c58b54;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.card button {
+    background: #222;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.card button:hover, .checkout:hover {
+    background: #c58b54;
+}
+
+.tentang {
+    background: #eee;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.tentang p {
+    margin-top: 15px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #222;
+    color: white;
+}
+
+.cart {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    max-width: 90%;
+    height: 100vh;
+    background: white;
+    z-index: 20;
+    padding: 25px;
+    box-shadow: 0 0 20px #0003;
+    transition: .3s;
+    overflow-y: auto;
+}
+
+.cart.active {
+    right: 0;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    border: none;
+    background: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#isiCart {
+    margin: 35px 0;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    gap: 10px;
+}
+
+.checkout {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #222;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+@media(max-width: 768px) {
+    header {
+        padding: 18px 4%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .produk-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 480px) {
+    .produk-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+}

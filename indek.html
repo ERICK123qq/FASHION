@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHION STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>FASHION<span>STORE.</span></h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang</a>
+    </nav>
+    <button onclick="toggleCart()">
+        🛒 Keranjang (<span id="jumlah">0</span>)
+    </button>
+</header>
+
+<section class="hero">
+    <div>
+        <p>NEW COLLECTION 2026</p>
+        <h1>Upgrade Your<br>Fashion Style.</h1>
+        <p>Temukan pakaian terbaik dengan gaya modern.</p>
+        <a href="#produk" class="btn">Belanja Sekarang</a>
+    </div>
+</section>
+
+<section id="produk" class="produk">
+    <h2>Produk Terbaru</h2>
+    <p>Pilihan fashion terbaik untuk kamu.</p>
+
+    <div class="produk-container" id="daftarProduk"></div>
+</section>
+
+<section id="tentang" class="tentang">
+    <h2>Tentang Fashion Store</h2>
+    <p>Kami menyediakan pakaian berkualitas dengan desain modern dan harga terjangkau.</p>
+</section>
+
+<div class="cart" id="cart">
+    <h2>Keranjang Belanja</h2>
+    <button class="close" onclick="toggleCart()">✕</button>
+    <div id="isiCart"></div>
+    <h3>Total: Rp <span id="total">0</span></h3>
+    <button class="checkout" onclick="checkout()">Checkout WhatsApp</button>
+</div>
+
+<footer>
+    <p>© 2026 Fashion Store. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
